@@ -7,9 +7,9 @@ toc::[]
 Player Bank
 -----------
 
-[[bank-deposit]]
+[[deposit]]
 Deposit
-~~~~~~~
+^^^^^^^
 
 *CraftBagExtended:BankDeposit( __slotIndex__, __quantity__, _callback_ )*
 
@@ -23,9 +23,9 @@ possible. Otherwise, returns __true__.
 
 '''''
 
-[[bank-deposit-dialog]]
+[[deposit-dialog]]
 Deposit Dialog
-~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^
 
 *CraftBagExtended:BankDepositDialog( __slotIndex__, _callback_ )*
 
@@ -36,9 +36,9 @@ prompt.
 
 '''''
 
-[[bank-withdraw]]
+[[withdraw]]
 Withdraw
-~~~~~~~~
+^^^^^^^^
 
 *CraftBagExtended:BankWithdraw( __slotIndex__, __backpackCallback__,_craftbagCallback_ )*
 
@@ -57,9 +57,9 @@ __false__. Otherwise, returns __true__.
 Guild Bank
 ----------
 
-[[guildbank-deposit]]
+[[deposit-1]]
 Deposit
-~~~~~~~
+^^^^^^^
 
 *CraftBagExtended:GuildBankDeposit( __slotIndex__, __quantity__, __backpackCallback__, _guildBankCallback_ )*
 
@@ -76,9 +76,9 @@ craft bag, and returns __false__. Otherwise, returns __true__.
 
 '''''
 
-[[guildbank-deposit-dialog]]
+[[deposit-dialog-1]]
 Deposit Dialog
-~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^
 
 *CraftBagExtended:GuildBankDepositDialog( __slotIndex__, __backpackCallback__, _guildBankCallback_ )*
 
