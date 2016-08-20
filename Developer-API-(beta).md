@@ -1,7 +1,5 @@
 # Player Bank
 
-***
-
 ###CraftBagExtended:BankDeposit( _slotIndex_, _quantity_, _callback_ )
 
 returns **boolean**
@@ -28,8 +26,6 @@ Withdraws a given stack of mats from the player bank and then automatically stow
 
 # Guild Bank
 
-***
-
 ###CraftBagExtended:GuildBankDeposit( _slotIndex_, _quantity_, _backpackCallback_, _guildBankCallback_ )
 
 returns **boolean**
@@ -47,8 +43,6 @@ Same as CraftBagExtended:GuildBankDeposit(), but with a quantity dialog prompt.
 ***
 
 # Mail Send Attachments
-
-***
 
 
 ... This is a work in progress.  Please excuse the formatting
