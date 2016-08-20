@@ -7,9 +7,11 @@ toc::[]
 Player Bank
 -----------
 
-[[bankdeposit]]
-CraftBagExtended:BankDeposit( __slotIndex__, __quantity__, _callback_ )
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[[bank-deposit]]
+Deposit
+~~~~~~~
+
+*CraftBagExtended:BankDeposit( __slotIndex__, __quantity__, _callback_ )*
 
 returns *boolean*
 
@@ -21,9 +23,11 @@ possible. Otherwise, returns __true__.
 
 '''''
 
-[[bankdepositdialog]]
-CraftBagExtended:BankDepositDialog( __slotIndex__, _callback_ )
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[[bank-deposit-dialog]]
+Deposit Dialog
+~~~~~~~~~~~~~~
+
+*CraftBagExtended:BankDepositDialog( __slotIndex__, _callback_ )*
 
 returns *boolean*
 
@@ -32,9 +36,11 @@ prompt.
 
 '''''
 
-[[bankwithdraw]]
-CraftBagExtended:BankWithdraw( __slotIndex__, __backpackCallback__, _craftbagCallback_ )
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[[bank-withdraw]]
+Withdraw
+~~~~~~~~
+
+*CraftBagExtended:BankWithdraw( __slotIndex__, __backpackCallback__,_craftbagCallback_ )*
 
 returns *boolean*
 
@@ -51,9 +57,11 @@ __false__. Otherwise, returns __true__.
 Guild Bank
 ----------
 
-[[guildbankdeposit]]
-CraftBagExtended:GuildBankDeposit( __slotIndex__, __quantity__, __backpackCallback__, _guildBankCallback_ )
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[[guildbank-deposit]]
+Deposit
+~~~~~~~
+
+*CraftBagExtended:GuildBankDeposit( __slotIndex__, __quantity__, __backpackCallback__, _guildBankCallback_ )*
 
 returns *boolean*
 
@@ -68,9 +76,11 @@ craft bag, and returns __false__. Otherwise, returns __true__.
 
 '''''
 
-[[guildbankdepositdialog]]
-CraftBagExtended:GuildBankDepositDialog( __slotIndex__, __backpackCallback__, _guildBankCallback_ )
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[[guildbank-deposit-dialog]]
+Deposit Dialog
+~~~~~~~~~~~~~~
+
+*CraftBagExtended:GuildBankDepositDialog( __slotIndex__, __backpackCallback__, _guildBankCallback_ )*
 
 returns *boolean*
 
