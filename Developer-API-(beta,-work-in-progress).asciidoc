@@ -166,6 +166,7 @@ CraftBagExtended:MailDetach(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Detaches an attached stack of mats and immediately returns it
 to the craft bag.
+[horizontal]
 *slotIndex*:: index in the backpack of the attached slot to move
 *detachedCallback*:: reference to function that gets raised after the
 stack is detached. Receives two parameters (transferItem, attachmentIndex).
