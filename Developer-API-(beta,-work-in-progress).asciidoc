@@ -7,7 +7,7 @@ toc::[]
 Player Bank
 -----------
 
-[[craftbagextendedbankdeposit-slotindex-quantity-callback]]
+[[bankdeposit]]
 CraftBagExtended:BankDeposit( __slotIndex__, __quantity__, _callback_ )
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -21,7 +21,7 @@ possible. Otherwise, returns __true__.
 
 '''''
 
-[[craftbagextendedbankdepositdialog-slotindex-callback]]
+[[bankdepositdialog]]
 CraftBagExtended:BankDepositDialog( __slotIndex__, _callback_ )
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -32,7 +32,7 @@ prompt.
 
 '''''
 
-[[craftbagextendedbankwithdraw-slotindex-backpackcallback-craftbagcallback]]
+[[bankwithdraw]]
 CraftBagExtended:BankWithdraw( __slotIndex__, __backpackCallback__, _craftbagCallback_ )
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -51,7 +51,7 @@ __false__. Otherwise, returns __true__.
 Guild Bank
 ----------
 
-[[craftbagextendedguildbankdeposit-slotindex-quantity-backpackcallback-guildbankcallback]]
+[[guildbankdeposit]]
 CraftBagExtended:GuildBankDeposit( __slotIndex__, __quantity__, __backpackCallback__, _guildBankCallback_ )
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -68,7 +68,7 @@ craft bag, and returns __false__. Otherwise, returns __true__.
 
 '''''
 
-[[craftbagextendedguildbankdepositdialog-slotindex-backpackcallback-guildbankcallback]]
+[[guildbankdepositdialog]]
 CraftBagExtended:GuildBankDepositDialog( __slotIndex__, __backpackCallback__, _guildBankCallback_ )
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
