@@ -6,9 +6,13 @@
 
 Deposits a given quantity of a craft bag stack to the player bank.  If quantity is nil, the max stack size is used.  Automatically runs an optional callback once the deposit is complete.  Raises an alert and returns _false_ if the deposit is not possible.  Otherwise, returns _true_.
 
+***
+
 **boolean** `CraftBagExtended:BankDepositDialog( slotIndex, callback )`
 
 Same as CraftBagExtended:BankDeposit(), but with a quantity dialog prompt.
+
+***
 
 **boolean** `CraftBagExtended:BankWithdraw( slotIndex, backpackCallback, craftbagCallback )`
 
@@ -20,9 +24,12 @@ Withdraws a given stack of mats from the player bank and then automatically stow
 
 Retrieves a given quantity of mats from a given craft bag slot index, and then automatically deposits them in the currently-selected guild bank. If quantity is nil, then the max stack is deposited. An optional callback can be raised both when the mats arrive in the backpack and/or when they arrive in the guild bank. If there are no backpack slots available, or no guild bank is selected, or if the current guild or user doesn't have bank privileges, an alert is raised, no mats leave the craft bag, and returns _false_. Otherwise, returns _true_.
 
+***
+
 **boolean** `CraftBagExtended:GuildBankDepositDialog( slotIndex, backpackCallback, guildBankCallback )`
 
 Same as CraftBagExtended:GuildBankDeposit(), but with a quantity dialog prompt.
+
 
 # Mail Send Attachments
 
