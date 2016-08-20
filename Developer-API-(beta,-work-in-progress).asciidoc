@@ -20,6 +20,7 @@ end
 
 The single passed parameter, _transferItem_, will be of the following type:
 
+[[craftbagextendedclassestransferitem]]
 CraftBagExtended.classes.TransferItem
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 [horizontal]
@@ -32,16 +33,18 @@ transfer
 *targetBag*:: the destination bag id the item was transferred to
 *targetSlotIndex*:: the destination slot index the item was transferred to
 
-[NOTE]
+**********************************************
 The following fields are for internal use only
+**********************************************
 [horizontal]
-callback:: a function or ordered list of functions to be
-called whenever a slot action like a bag transfer or mail attachment completes
-queue:: CraftBagExtended.classes.TransferQueue instance that created this item
-noAutoReturn:: used by the main inventory Retrieve
+[small silver]#callback#:: [small]#a function or ordered list of functions to be
+called whenever a slot action like a bag transfer or mail attachment completes#
+[small silver]#queue#:: [small]#CraftBagExtended.classes.TransferQueue instance
+that created this item#
+[small silver]#noAutoReturn#:: [small]#used by the main inventory Retrieve
  commands to indicate that the stack should not be marked for automatic
  return to the craft bag on certain operations, such as detaching from mail or
- withdrawing from the player bank
+ withdrawing from the player bank#
 
 [[player-bank-api]]
 Player Bank API
