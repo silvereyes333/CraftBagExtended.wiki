@@ -46,6 +46,7 @@ noAutoReturn:: used by the main inventory Retrieve
 [[player-bank-api]]
 Player Bank API
 ---------------
+[[craftbagextendedbankdeposit]]
 CraftBagExtended:BankDeposit(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Moves mats from the craft bag and immediately deposits them without a
@@ -61,6 +62,7 @@ stack arrives in the player bank
 otherwise _true_
 
 '''''
+[[craftbagextendedbankdepositdialog]]
 CraftBagExtended:BankDepositDialog(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Same as CraftBagExtended:BankDeposit(), but with a quantity dialog prompt.
@@ -74,6 +76,7 @@ stack arrives in the player bank
 otherwise _true_
 
 '''''
+[[craftbagextendedbankwithdraw]]
 CraftBagExtended:BankWithdraw(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Moves a given stack of mats from the player bank and then
@@ -92,6 +95,7 @@ otherwise _true_
 [[guild-bank-api]]
 Guild Bank API
 --------------
+[[craftbagextendedguildbankdeposit]]
 CraftBagExtended:GuildBankDeposit(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Moves mats from the craft bag to the backpack and then immediately deposits
@@ -107,7 +111,7 @@ stack arrives in the guild bank
 otherwise _true_
 
 '''''
-
+[[craftbagextendedguildbankdepositdialog]]
 CraftBagExtended:GuildBankDepositDialog(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Same as CraftBagExtended:GuildBankDeposit(), but with a quantity dialog prompt.
@@ -125,6 +129,7 @@ otherwise _true_
 [[mail-send-api]]
 Mail Send API
 -------------
+[[craftbagextendedmailattach]]
 CraftBagExtended:MailAttach(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Moves mats from the craft bag to the backpack and then immediately attaches them
@@ -141,7 +146,7 @@ stack is attached to the pending mail message. Receives two parameters
 otherwise _true_
 
 '''''
-
+[[craftbagextendedmailattachdialog]]
 CraftBagExtended:MailAttachDialog(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Same as CraftBagExtended:MailAttach(), but with a quantity dialog prompt.
@@ -156,7 +161,7 @@ stack is attached to the pending mail message. Receives two parameters
 otherwise _true_
 
 '''''
-
+[[craftbagextendedmaildetach]]
 CraftBagExtended:MailDetach(...)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Detaches an attached stack of mats and immediately returns it
