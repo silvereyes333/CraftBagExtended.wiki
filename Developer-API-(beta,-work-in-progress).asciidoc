@@ -297,7 +297,7 @@ arrives in the backpack.
 Receives two parameters (transferItem, tradeOfferSlotIndex).
 *stowedCallback*:: reference to function that gets raised after the stack
 arrives in the craft bag
-*_return_*:: _false_ if the stack cannot be retrieved for any reason or the
+*_return_*:: _false_ if the stack cannot be removed for any reason or the
 dialog is cancelled; otherwise _true_
 
 '''''
