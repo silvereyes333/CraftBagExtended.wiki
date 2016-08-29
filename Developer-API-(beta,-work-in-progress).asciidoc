@@ -302,7 +302,7 @@ dialog is cancelled; otherwise _true_
 
 '''''
 
-[[trade-api]]
+[[trading-house--guild-store-api]]
 Trading House / Guild Store API
 -------------------------------
 
