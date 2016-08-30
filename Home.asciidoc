@@ -1,6 +1,9 @@
 :toc:
 :toc-placement!:
 
+Developer API
+=============
+
 toc::[]
 
 [[how-to-use]]
