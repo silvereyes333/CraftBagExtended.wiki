@@ -16,7 +16,7 @@ Introduction
 Beginning with version 2.0.0, Craft Bag Extended exposes a public API that other
 addons can use to integrate extra functionality into Craft Bag Extended.
 
-[[checking-for-cbe]]
+[[checking-for-craft-bag-extended]]
 Checking for Craft Bag Extended
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 To check to see if Craft Bag Extended is available, just check that the
@@ -38,8 +38,8 @@ be backwards-compatible, major versions introduce breaking changes.
 To check the current version installed, use CraftBagExtended.apiVersion:
 
 ------------------------
-if CraftBagExtended 
-   and CraftBagExtended.apiVersion >= 1.0 
+if CraftBagExtended
+   and CraftBagExtended.apiVersion >= 1.0
    and CraftBagExtended.apiVersion < 2.0
 then
     -- do stuff
