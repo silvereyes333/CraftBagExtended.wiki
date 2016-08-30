@@ -3,14 +3,51 @@
 
 toc::[]
 
-[[callbacks]]
-Callbacks
----------
+[[how-to-use]]
+How to Use
+-----------
+
+[[introduction]]
+Introduction
+^^^^^^^^^^^^
+Beginning with version 2.0.0, Craft Bag Extended exposes a public API that other
+addons can use to integrate extra functionality into Craft Bag Extended.
+
+[[checking-for-cbe]]
+Checking for Craft Bag Extended
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+To check to see if Craft Bag Extended is available, just check that the
+CraftBagExtended global variable exists.
+------------------------
+if CraftBagExtended then
+    -- do stuff
+end
+------------------------
+[[api-version]]
+API Version
+^^^^^^^^^^^
+[horizontal]
+*Current Version*:: 1.0
+
+The API will always follow semantic versioning standards: minor versions will
+be backwards-compatible, major versions introduce breaking changes.
+
+To check the current version installed, use CraftBagExtended.apiVersion:
+
+------------------------
+if CraftBagExtended 
+   and CraftBagExtended.apiVersion >= 1.0 
+   and CraftBagExtended.apiVersion < 2.0
+then
+    -- do stuff
+end
+------------------------
+
 [[signature]]
-Signature
+Callbacks
 ^^^^^^^^^
 Unless otherwise specified, all callback functions specified as parameters
-in the following API can be assumed to use the following signature:
+in the following APIs can be assumed to use the following signature:
 
 -----------------------------------
 function callback( transferItem )
