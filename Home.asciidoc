@@ -46,7 +46,7 @@ then
 end
 ------------------------
 
-[[signature]]
+[[callbacks]]
 Callbacks
 ^^^^^^^^^
 Unless otherwise specified, all callback functions specified as parameters
